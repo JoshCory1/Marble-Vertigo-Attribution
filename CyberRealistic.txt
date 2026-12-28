@@ -12,7 +12,7 @@ Usage of:
 	(modified) stars_night_background_winter.png
 
 Objects below drawn by Kenny but modified with CyberRealistic
-	see: https://github.com/JoshCory1/marble_vertigo/blob/master/Attribution/Licenses/License.txt and https://github.com/JoshCory1/marble_vertigo/blob/master/Attribution/Kenney.txt
+	see: https://github.com/JoshCory1/marble_vertigo/blob/master/Attribution/Licenses/Kenny and https://github.com/JoshCory1/marble_vertigo/blob/master/Attribution/Kenney.txt
 	(modified) marble_v2.png
 	(modified) marble_v3.png
 	(modified) marble_v4.png
