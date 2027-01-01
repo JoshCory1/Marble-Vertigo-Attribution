@@ -14,7 +14,7 @@ Usage of:
 	
 
 Licenses:
-	https://github.com/JoshCory1/marble_vertigo/blob/master/Attribution/Licenses/ovali
+	https://github.com/JoshCory1/Marble-Vertigo-Attribution/tree/main/Licenses/ovali
 	
 Website:
 	https://ovanisound.com/
